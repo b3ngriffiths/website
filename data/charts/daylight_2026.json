@@ -1,0 +1,88 @@
+{
+  "title": "Average Time in Daylight (2026)",
+  "type": "area",
+  "format": "trim",
+  "showKey": false,
+  "zero": true,
+  "series": [
+    {
+      "name": "Minutes",
+      "color": "#e6b325",
+      "colorDark": "#fff196"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Jan",
+      "values": [
+        49.1
+      ]
+    },
+    {
+      "label": "Feb",
+      "values": [
+        49.9
+      ]
+    },
+    {
+      "label": "Mar",
+      "values": [
+        69.7
+      ]
+    },
+    {
+      "label": "Apr",
+      "values": [
+        59.1
+      ]
+    },
+    {
+      "label": "May",
+      "values": [
+        196.9
+      ]
+    },
+    {
+      "label": "Jun",
+      "values": [
+        276.2
+      ]
+    },
+    {
+      "label": "Jul",
+      "values": [
+        234.3
+      ]
+    },
+    {
+      "label": "Aug",
+      "values": [
+        231.4
+      ]
+    },
+    {
+      "label": "Sep",
+      "values": [
+        167.2
+      ]
+    },
+    {
+      "label": "Oct",
+      "values": [
+        74.5
+      ]
+    },
+    {
+      "label": "Nov",
+      "values": [
+        51.5
+      ]
+    },
+    {
+      "label": "Dec",
+      "values": [
+        30.0
+      ]
+    }
+  ]
+}

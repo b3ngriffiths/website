@@ -1,0 +1,90 @@
+{
+  "title": "Average Sleep (2026)",
+  "type": "line",
+  "format": "trim",
+  "showKey": false,
+  "dots": true,
+  "zero": false,
+  "curve": 0.7,
+  "series": [
+    {
+      "name": "Hours asleep",
+      "color": "#1d81a2",
+      "colorDark": "#6ec4ea"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Jan",
+      "values": [
+        6.98
+      ]
+    },
+    {
+      "label": "Feb",
+      "values": [
+        6.74
+      ]
+    },
+    {
+      "label": "Mar",
+      "values": [
+        7.03
+      ]
+    },
+    {
+      "label": "Apr",
+      "values": [
+        6.78
+      ]
+    },
+    {
+      "label": "May",
+      "values": [
+        6.36
+      ]
+    },
+    {
+      "label": "Jun",
+      "values": [
+        6.55
+      ]
+    },
+    {
+      "label": "Jul",
+      "values": [
+        5.69
+      ]
+    },
+    {
+      "label": "Aug",
+      "values": [
+        6.82
+      ]
+    },
+    {
+      "label": "Sep",
+      "values": [
+        6.46
+      ]
+    },
+    {
+      "label": "Oct",
+      "values": [
+        7.3
+      ]
+    },
+    {
+      "label": "Nov",
+      "values": [
+        7.21
+      ]
+    },
+    {
+      "label": "Dec",
+      "values": [
+        6.77
+      ]
+    }
+  ]
+}

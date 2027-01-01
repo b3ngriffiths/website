@@ -1,0 +1,140 @@
+{
+  "title": "Distance Travelled, miles (2026)",
+  "type": "stacked",
+  "format": "int",
+  "showKey": true,
+  "keyUnit": "Miles",
+  "zero": true,
+  "total": true,
+  "series": [
+    {
+      "name": "Drive",
+      "color": "#18a1cd",
+      "colorDark": "#4cb8e0"
+    },
+    {
+      "name": "Train",
+      "color": "#00dca6"
+    },
+    {
+      "name": "Ferry",
+      "color": "#e0a84a",
+      "colorDark": "#ffca76"
+    },
+    {
+      "name": "Fly",
+      "color": "#fa8c00",
+      "colorDark": "#ffb347"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Jan",
+      "values": [
+        1039,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "Feb",
+      "values": [
+        1085,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "Mar",
+      "values": [
+        1249,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "Apr",
+      "values": [
+        1230,
+        436,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "May",
+      "values": [
+        1406,
+        0,
+        0,
+        1820
+      ]
+    },
+    {
+      "label": "Jun",
+      "values": [
+        1093,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "Jul",
+      "values": [
+        1913,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "Aug",
+      "values": [
+        863,
+        436,
+        328,
+        0
+      ]
+    },
+    {
+      "label": "Sep",
+      "values": [
+        1599,
+        0,
+        328,
+        0
+      ]
+    },
+    {
+      "label": "Oct",
+      "values": [
+        1093,
+        58,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "Nov",
+      "values": [
+        1349,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "Dec",
+      "values": [
+        1223,
+        762,
+        0,
+        0
+      ]
+    }
+  ]
+}

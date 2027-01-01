@@ -1,0 +1,30 @@
+.grocery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem 1.4rem;
+  margin: 0.4rem 0 0.9rem;
+}
+
+.grocery-grid h3 {
+  margin: 0 0 0.3rem;
+}
+
+.grocery-grid ol,
+.grocery-grid ul {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+
+.grocery-grid li {
+  margin: 0.12rem 0;
+}
+
+.grocery-grid ul li {
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .grocery-grid {
+    grid-template-columns: 1fr;
+  }
+}

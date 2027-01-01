@@ -1,0 +1,61 @@
+{
+  "title": "Performance (2026)",
+  "views": [
+    {
+      "name": "VO2 Max",
+      "type": "line",
+      "format": "trim",
+      "showKey": false,
+      "dots": true,
+      "series": [
+        {
+          "name": "VO2 Max",
+          "color": "#09bb9f",
+          "colorDark": "#2ee0b8"
+        }
+      ],
+      "rows": [
+        { "label": "Jan", "values": [42.6] },
+        { "label": "Feb", "values": [42.9] },
+        { "label": "Mar", "values": [44.9] },
+        { "label": "Apr", "values": [44.1] },
+        { "label": "May", "values": [43.9] },
+        { "label": "Jun", "values": [43.4] },
+        { "label": "Jul", "values": [42.2] },
+        { "label": "Aug", "values": [43.0] },
+        { "label": "Sep", "values": [42.7] },
+        { "label": "Oct", "values": [43.8] },
+        { "label": "Nov", "values": [41.3] },
+        { "label": "Dec", "values": [39.2] }
+      ]
+    },
+    {
+      "name": "Resting HR",
+      "type": "line",
+      "format": "int",
+      "showKey": false,
+      "dots": true,
+      "series": [
+        {
+          "name": "Resting HR",
+          "color": "#d73129",
+          "colorDark": "#ff6258"
+        }
+      ],
+      "rows": [
+        { "label": "Jan", "values": [49] },
+        { "label": "Feb", "values": [49] },
+        { "label": "Mar", "values": [48] },
+        { "label": "Apr", "values": [50] },
+        { "label": "May", "values": [53] },
+        { "label": "Jun", "values": [51] },
+        { "label": "Jul", "values": [52] },
+        { "label": "Aug", "values": [51] },
+        { "label": "Sep", "values": [49] },
+        { "label": "Oct", "values": [50] },
+        { "label": "Nov", "values": [52] },
+        { "label": "Dec", "values": [58] }
+      ]
+    }
+  ]
+}

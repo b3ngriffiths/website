@@ -1,0 +1,89 @@
+{
+  "title": "Average Daily Exercise (2026)",
+  "type": "bars",
+  "format": "int",
+  "showKey": false,
+  "zero": false,
+  "yMin": 35,
+  "yMax": 70,
+  "series": [
+    {
+      "name": "2026",
+      "color": "#00dca6"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Jan",
+      "values": [
+        46
+      ]
+    },
+    {
+      "label": "Feb",
+      "values": [
+        62
+      ]
+    },
+    {
+      "label": "Mar",
+      "values": [
+        48
+      ]
+    },
+    {
+      "label": "Apr",
+      "values": [
+        51
+      ]
+    },
+    {
+      "label": "May",
+      "values": [
+        50
+      ]
+    },
+    {
+      "label": "Jun",
+      "values": [
+        59
+      ]
+    },
+    {
+      "label": "Jul",
+      "values": [
+        54
+      ]
+    },
+    {
+      "label": "Aug",
+      "values": [
+        52
+      ]
+    },
+    {
+      "label": "Sep",
+      "values": [
+        63
+      ]
+    },
+    {
+      "label": "Oct",
+      "values": [
+        47
+      ]
+    },
+    {
+      "label": "Nov",
+      "values": [
+        46
+      ]
+    },
+    {
+      "label": "Dec",
+      "values": [
+        41
+      ]
+    }
+  ]
+}

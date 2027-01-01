@@ -1,0 +1,38 @@
+{
+  "title": "Energy Data (2026)",
+  "type": "split",
+  "format": "trim",
+  "independent": true,
+  "showKey": true,
+  "series": [
+    {
+      "name": "Solar Generated (kWh)",
+      "color": "#e6b325",
+      "colorDark": "#ffca4a"
+    },
+    {
+      "name": "Import from Grid (kWh)",
+      "color": "#18a1cd",
+      "colorDark": "#4cb8e0"
+    },
+    {
+      "name": "Export to Grid (kWh)",
+      "color": "#00b07d",
+      "colorDark": "#32e9b5"
+    }
+  ],
+  "rows": [
+    { "label": "Jan", "values": [50.5, 2134.8, 7.0] },
+    { "label": "Feb", "values": [82.9, 1535.7, 7.0] },
+    { "label": "Mar", "values": [260.7, 1500.8, 99.4] },
+    { "label": "Apr", "values": [436.5, 1218.3, 292.8] },
+    { "label": "May", "values": [436.6, 965.5, 282.1] },
+    { "label": "Jun", "values": [408.2, 883.4, 309.3] },
+    { "label": "Jul", "values": [474.3, 1144.0, 312.4] },
+    { "label": "Aug", "values": [362.1, 787.6, 260.4] },
+    { "label": "Sep", "values": [266.6, 981.1, 197.6] },
+    { "label": "Oct", "values": [181.3, 1261.6, 96.5] },
+    { "label": "Nov", "values": [80.1, 1913.4, 10.8] },
+    { "label": "Dec", "values": [38.5, 1887.2, 7.9] }
+  ]
+}

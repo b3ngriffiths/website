@@ -1,0 +1,58 @@
+{
+  "title": "Mobile Data (2026)",
+  "type": "bars",
+  "format": "trim",
+  "showKey": true,
+  "zero": true,
+  "series": [
+    {
+      "name": "Average per day (MB)",
+      "color": "#18a1cd",
+      "colorDark": "#4cb8e0"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Mon",
+      "values": [
+        194.61
+      ]
+    },
+    {
+      "label": "Tue",
+      "values": [
+        382.47
+      ]
+    },
+    {
+      "label": "Wed",
+      "values": [
+        243.11
+      ]
+    },
+    {
+      "label": "Thu",
+      "values": [
+        327.44
+      ]
+    },
+    {
+      "label": "Fri",
+      "values": [
+        310.16
+      ]
+    },
+    {
+      "label": "Sat",
+      "values": [
+        385.13
+      ]
+    },
+    {
+      "label": "Sun",
+      "values": [
+        515.27
+      ]
+    }
+  ]
+}
