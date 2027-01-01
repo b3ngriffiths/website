@@ -1,0 +1,106 @@
+{
+  "title": "Steps (2026)",
+  "type": "columns",
+  "format": "int",
+  "tabs": true,
+  "showKey": false,
+  "zero": true,
+  "series": [
+    {
+      "name": "Daily Average",
+      "color": "#18a1cd",
+      "colorDark": "#4cb8e0"
+    },
+    {
+      "name": "Total Steps",
+      "color": "#18a1cd",
+      "colorDark": "#4cb8e0"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Jan",
+      "values": [
+        9479,
+        293847
+      ]
+    },
+    {
+      "label": "Feb",
+      "values": [
+        11057,
+        309609
+      ]
+    },
+    {
+      "label": "Mar",
+      "values": [
+        9756,
+        302445
+      ]
+    },
+    {
+      "label": "Apr",
+      "values": [
+        9386,
+        281582
+      ]
+    },
+    {
+      "label": "May",
+      "values": [
+        10865,
+        336803
+      ]
+    },
+    {
+      "label": "Jun",
+      "values": [
+        8997,
+        269907
+      ]
+    },
+    {
+      "label": "Jul",
+      "values": [
+        8763,
+        271641
+      ]
+    },
+    {
+      "label": "Aug",
+      "values": [
+        10060,
+        311860
+      ]
+    },
+    {
+      "label": "Sep",
+      "values": [
+        8675,
+        260255
+      ]
+    },
+    {
+      "label": "Oct",
+      "values": [
+        7785,
+        241328
+      ]
+    },
+    {
+      "label": "Nov",
+      "values": [
+        8060,
+        241807
+      ]
+    },
+    {
+      "label": "Dec",
+      "values": [
+        7635,
+        236687
+      ]
+    }
+  ]
+}

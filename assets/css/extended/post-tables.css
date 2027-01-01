@@ -1,0 +1,9 @@
+/* Fit four-column post tables on phones without sideways scrolling */
+@media (max-width: 640px) {
+  .post-content table:not(.chart-data) th,
+  .post-content table:not(.chart-data) td {
+    min-width: 0;
+    padding: 0.4rem 0.45rem;
+    font-size: 15px;
+  }
+}

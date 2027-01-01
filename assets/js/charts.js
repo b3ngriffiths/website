@@ -185,6 +185,11 @@
   function key(spec) {
     const row = document.createElement("div");
     row.className = "chart-key";
+    if (spec.keyUnit) {
+      const unit = document.createElement("span");
+      unit.textContent = spec.keyUnit + ":";
+      row.append(unit);
+    }
     spec.series.forEach(function (series) {
       const item = document.createElement("span");
       const swatch = document.createElement("i");
@@ -195,12 +200,22 @@
     return row;
   }
 
+  function tabItems(spec) {
+    return spec.views || spec.series;
+  }
+
+  function activeSpec(st) {
+    if (!st.spec.views) return st.spec;
+    return st.spec.views[st.tab || 0];
+  }
+
   function tabs(fig, spec) {
     const st = fig._chart;
+    const items = tabItems(spec);
     const list = document.createElement("div");
     list.className = "chart-tabs";
     list.setAttribute("role", "tablist");
-    spec.series.forEach(function (series, i) {
+    items.forEach(function (series, i) {
       const button = document.createElement("button");
       button.type = "button";
       button.setAttribute("role", "tab");
@@ -219,7 +234,7 @@
       if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
       event.preventDefault();
       const dir = event.key === "ArrowRight" ? 1 : -1;
-      st.tab = (st.tab + dir + spec.series.length) % spec.series.length;
+      st.tab = (st.tab + dir + items.length) % items.length;
       draw(fig, true);
       const next = fig.querySelectorAll(".chart-tabs button")[st.tab];
       if (next) next.focus();
@@ -279,7 +294,8 @@
         const label = format(value, spec.format);
         const lw = measure(label, 11, 500);
         const inside = bw > lw + 10;
-        text(svg, label, x + 4, by + bh / 2 + 0.5, {
+        const tx = inside ? x + 4 : x + bw + 4;
+        text(svg, label, tx, by + bh / 2 + 0.5, {
           size: 11,
           weight: 500,
           baseline: "middle",
@@ -310,7 +326,9 @@
     });
     const max = Math.max.apply(null, totals.concat([1]));
     const min = Math.min.apply(null, totals.concat([0]));
-    const framed = axis(Math.min(0, min), Math.max(0, max), true, false);
+    const floor = !stacked && spec.yMin != null ? spec.yMin : Math.min(0, min);
+    const ceil = !stacked && spec.yMax != null ? spec.yMax : Math.max(0, max);
+    const framed = axis(floor, ceil, true, spec.yMax != null);
     const endLabel = format(Math.abs(min) > max ? min : max, spec.format);
     const endW = !stacked || spec.total
       ? Math.ceil(measure(endLabel, 12, 500)) + 14
@@ -318,14 +336,32 @@
     const plotL = labelW;
     const plotR = width - endW;
     const plotW = Math.max(20, plotR - plotL);
-    const axisH = stacked ? 22 : 4;
+    const showAxis = stacked || spec.yMin != null;
+    const axisH = showAxis ? 22 : 4;
     const rowH = rows.length > 8 ? 26 : 30;
     const height = axisH + rows.length * rowH + 4;
     size(svg, width, height);
 
-    if (stacked) {
-      framed.ticks.forEach(function (tick) {
-        const x = plotL + ((tick - framed.min) / (framed.max - framed.min)) * plotW;
+    if (showAxis) {
+      const tickX = function (tick) {
+        return plotL + ((tick - framed.min) / (framed.max - framed.min)) * plotW;
+      };
+      const collides = function (stride) {
+        let lastRight = -Infinity;
+        return framed.ticks.some(function (tick, i) {
+          if (i % stride) return false;
+          const x = tickX(tick);
+          const w = measure(format(tick, spec.format), 11, 450);
+          const left = plotR - x < 4 ? x - w : x - plotL < 4 ? x : x - w / 2;
+          if (left < lastRight + 6) return true;
+          lastRight = left + w;
+          return false;
+        });
+      };
+      let stride = 1;
+      while (stride < framed.ticks.length && collides(stride)) stride += 1;
+      framed.ticks.forEach(function (tick, i) {
+        const x = tickX(tick);
         const line = el("line", {
           x1: Math.round(x),
           x2: Math.round(x),
@@ -335,6 +371,7 @@
           "shape-rendering": "crispEdges",
         });
         svg.append(line);
+        if (i % stride) return;
         const atStart = x - plotL < 4;
         const atEnd = plotR - x < 4;
         text(svg, format(tick, spec.format), x, 11, {
@@ -381,13 +418,14 @@
         }
       } else {
         const value = row.values[0] || 0;
-        const scaleMin = min < 0 ? framed.min : 0;
-        const scaleMax = min < 0 ? framed.max : max;
+        const scaleMin = spec.yMin != null ? framed.min : (min < 0 ? framed.min : 0);
+        const scaleMax = spec.yMin != null || spec.yMax != null ? framed.max : (min < 0 ? framed.max : max);
         const span = (scaleMax - scaleMin) || 1;
         const xAt = function (v) { return plotL + ((v - scaleMin) / span) * plotW; };
         const fill = value < 0 && spec.series[1] ? colorOf(spec.series[1]) : colorOf(spec.series[0]);
-        const x0 = xAt(Math.min(0, value));
-        const x1 = xAt(Math.max(0, value));
+        const base = spec.yMin != null ? scaleMin : 0;
+        const x0 = xAt(Math.min(base, value));
+        const x1 = xAt(Math.max(base, value));
         if (x1 - x0 > 0) rect(svg, x0, by, x1 - x0, bh, { fill: fill });
         const label = format(value, spec.format);
         const lw = measure(label, 12, 500);
@@ -453,10 +491,12 @@
       const hover = rect(svg, 0, y, width, rowH, { fill: "transparent" });
       text(svg, row.label, 0, y + rowH / 2, { size: 12, weight: 550, baseline: "middle" });
       const outer = Math.min(row.values[0] || 0, framed.max);
-      const inner = Math.min(row.values[1] || 0, framed.max);
       const mid = y + rowH / 2;
       rect(svg, plotL, mid - 6, scale(outer) - plotL, 12, { fill: colorOf(spec.series[0]) });
-      rect(svg, plotL, mid - 3, scale(inner) - plotL, 6, { fill: colorOf(spec.series[1]) });
+      if (spec.series[1]) {
+        const inner = Math.min(row.values[1] || 0, framed.max);
+        rect(svg, plotL, mid - 3, scale(inner) - plotL, 6, { fill: colorOf(spec.series[1]) });
+      }
       const hit = rect(svg, 0, y, width, rowH, { fill: "transparent", class: "chart-hit" });
       const show = function (event) {
         hover.setAttribute("fill", "var(--chart-hover)");
@@ -541,8 +581,9 @@
     });
   }
 
-  function monotone(points) {
+  function monotone(points, tension) {
     const n = points.length;
+    const tns = tension == null ? 1 : tension;
     if (!n) return "";
     if (n === 1) return "M" + points[0].x + "," + points[0].y;
     const dx = [];
@@ -574,10 +615,10 @@
     }
     let d = "M" + points[0].x + "," + points[0].y;
     for (let i = 0; i < n - 1; i++) {
-      const c1x = points[i].x + dx[i] / 3;
-      const c1y = points[i].y + (m[i] * dx[i]) / 3;
-      const c2x = points[i + 1].x - dx[i] / 3;
-      const c2y = points[i + 1].y - (m[i + 1] * dx[i]) / 3;
+      const c1x = points[i].x + (dx[i] / 3) * tns;
+      const c1y = points[i].y + (m[i] * dx[i] / 3) * tns;
+      const c2x = points[i + 1].x - (dx[i] / 3) * tns;
+      const c2y = points[i + 1].y - (m[i + 1] * dx[i] / 3) * tns;
       d += " C" + c1x + "," + c1y + " " + c2x + "," + c2y + " " + points[i + 1].x + "," + points[i + 1].y;
     }
     return d;
@@ -686,7 +727,10 @@
         const points = spec.rows.map(function (row, i) {
           return { x: xOf(i), y: yOf(row.values[index] || 0, top) };
         });
-        const d = monotone(points);
+        const tension = spec.curve === false ? 0 : (typeof spec.curve === "number" ? spec.curve : 1);
+        const d = tension <= 0
+          ? points.map(function (point, i) { return (i ? "L" : "M") + point.x + "," + point.y; }).join(" ")
+          : monotone(points, tension);
         if (spec.type === "area") {
           const area = el("path", {
             d: d + " L" + points[points.length - 1].x + "," + baseline + " L" + points[0].x + "," + baseline + " Z",
@@ -889,8 +933,8 @@
     hideTip();
     const view = fig.querySelector(".chart-view");
     view.replaceChildren();
-    const spec = st.spec;
-    if (spec.tabs) view.append(tabs(fig, spec));
+    const spec = activeSpec(st);
+    if (st.spec.tabs || st.spec.views) view.append(tabs(fig, st.spec));
     if (spec.showKey) view.append(key(spec));
     const svg = el("svg", { role: "presentation", "aria-hidden": "true" });
     view.append(svg);

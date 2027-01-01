@@ -1,0 +1,88 @@
+{
+  "title": "Mobile Data (2026), monthly",
+  "type": "bars",
+  "format": "trim",
+  "showKey": true,
+  "zero": true,
+  "series": [
+    {
+      "name": "Total per month (GB)",
+      "color": "#18a1cd",
+      "colorDark": "#4cb8e0"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Jan",
+      "values": [
+        5.97
+      ]
+    },
+    {
+      "label": "Feb",
+      "values": [
+        10.20
+      ]
+    },
+    {
+      "label": "Mar",
+      "values": [
+        8.82
+      ]
+    },
+    {
+      "label": "Apr",
+      "values": [
+        10.65
+      ]
+    },
+    {
+      "label": "May",
+      "values": [
+        11.88
+      ]
+    },
+    {
+      "label": "Jun",
+      "values": [
+        9.29
+      ]
+    },
+    {
+      "label": "Jul",
+      "values": [
+        7.36
+      ]
+    },
+    {
+      "label": "Aug",
+      "values": [
+        19.42
+      ]
+    },
+    {
+      "label": "Sep",
+      "values": [
+        14.03
+      ]
+    },
+    {
+      "label": "Oct",
+      "values": [
+        7.89
+      ]
+    },
+    {
+      "label": "Nov",
+      "values": [
+        4.31
+      ]
+    },
+    {
+      "label": "Dec",
+      "values": [
+        13.14
+      ]
+    }
+  ]
+}

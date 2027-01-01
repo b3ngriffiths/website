@@ -1,0 +1,104 @@
+{
+  "title": "Exercise Distance (2026)",
+  "type": "stacked",
+  "format": "trim",
+  "showKey": true,
+  "zero": true,
+  "series": [
+    {
+      "name": "Run (km)",
+      "color": "#00dca6"
+    },
+    {
+      "name": "Cycle (km)",
+      "color": "#e0a84a",
+      "colorDark": "#ffca76"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Jan",
+      "values": [
+        112.92,
+        0.0
+      ]
+    },
+    {
+      "label": "Feb",
+      "values": [
+        113.92,
+        0.0
+      ]
+    },
+    {
+      "label": "Mar",
+      "values": [
+        118.62,
+        5.76
+      ]
+    },
+    {
+      "label": "Apr",
+      "values": [
+        72.26,
+        57.26
+      ]
+    },
+    {
+      "label": "May",
+      "values": [
+        79.77,
+        28.98
+      ]
+    },
+    {
+      "label": "Jun",
+      "values": [
+        77.43,
+        141.23
+      ]
+    },
+    {
+      "label": "Jul",
+      "values": [
+        75.01,
+        90.58
+      ]
+    },
+    {
+      "label": "Aug",
+      "values": [
+        60.22,
+        51.54
+      ]
+    },
+    {
+      "label": "Sep",
+      "values": [
+        74.47,
+        88.51
+      ]
+    },
+    {
+      "label": "Oct",
+      "values": [
+        66.22,
+        0.0
+      ]
+    },
+    {
+      "label": "Nov",
+      "values": [
+        75.53,
+        9.77
+      ]
+    },
+    {
+      "label": "Dec",
+      "values": [
+        34.95,
+        8.13
+      ]
+    }
+  ]
+}

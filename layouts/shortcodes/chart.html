@@ -27,18 +27,19 @@
 {{- else -}}
 <figure class="chart" data-spec="{{ $spec | jsonify }}">
   <div class="chart-view"></div>
+  {{- range $spec.views | default (slice $spec) }}
   <table class="chart-data">
-    <caption>{{ $spec.title }}</caption>
+    <caption>{{ .name | default .title }}</caption>
     <thead>
       <tr>
         <th scope="col"></th>
-        {{- range $spec.series }}
+        {{- range .series }}
         <th scope="col">{{ .name }}</th>
         {{- end }}
       </tr>
     </thead>
     <tbody>
-      {{- range $spec.rows }}
+      {{- range .rows }}
       <tr>
         <th scope="row">{{ .label }}</th>
         {{- range .values }}
@@ -48,5 +49,6 @@
       {{- end }}
     </tbody>
   </table>
+  {{- end }}
 </figure>
 {{- end -}}
