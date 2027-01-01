@@ -93,7 +93,7 @@ Once they have that foothold, here are some ideas for what becomes possible:
 
 Insider threat doesn't require malicious intent. It requires access, opportunity, and organisational trust.
 
-Everyone "knows" to verify sender addresses. Everyone "knows" to question urgent requests from leadership. But knowing and doing are different things, especially when the email looks legitimate, comes from a trusted domain, carries the weight of authority, and demands urgency.
+Everyone "knows" to verify sender addresses. Everyone "knows" to question urgent requests from leadership. But knowing and doing are different things, especially when the email looks legitimate, comes from a trusted domain, carries the weight of authority, and demands urgency. That is why I later argued we should [assume the click](/posts/assume-the-click/).
 
 Even security professionals have blind spots. Our Red Team's entire job is thinking like attackers, yet they fell for an insider scenario because it exploited organisational trust rather than technical vulnerabilities. It looked like the CISO asking for the report.
 

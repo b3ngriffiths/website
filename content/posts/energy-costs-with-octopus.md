@@ -54,9 +54,7 @@ Whilst the import amount would have approximately halved, there is no income fro
 {{< chart "cost-without-export" >}}
 
 
-Without exporting, our electricity cost would have been 11 times higher at **£21.33**.
-
-Our electricity cost would have increased by nearly 10x to £21.33. Therefore, optimising for the export tariff was certainly cost effective.
+Without exporting, our electricity cost would have been about 11 times higher at **£21.33**. Therefore, optimising for the export tariff was certainly cost effective.
 
 ### Time of Use
 

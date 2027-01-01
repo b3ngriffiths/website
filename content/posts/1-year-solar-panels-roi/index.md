@@ -13,11 +13,11 @@ Unfortunately, there's many varying factors around the system, generation and co
 
 ## The Setup
 
-Our installation size is 3.3 kWp. This figure just indicates the systems peak generation capacity, so the maximum energy (3.3 kWh for us) that will be produced at the peak of a clear sky sunny day.
+Our installation size is 3.3 kWp. This figure just indicates the system's peak generation capacity, so the maximum power (3.3 kW for us) that will be produced at the peak of a clear sky sunny day.
 
-You can calculate the size by multiplying the number of panels by their peak power output. We have 8 x Jinko Tiger Neo N-Type 415 W = 3320 W aka 3.3 kWh.
+You can calculate the size by multiplying the number of panels by their peak power output. We have 8 x Jinko Tiger Neo N-Type 415 W = 3320 W aka 3.3 kWp.
 
-It is expected, as with everything, the panel performance will degrade over time. This was one of the main reasons I chose these specific Jinko modules, as they came with 25 year product warranty but more pertinent to this point a 30 year performance warranty with output guaranteed to be over 87%. Therefore, worst case scenario I'll lose 13% capacity over the next 30 years reducing the system size to 2.88 kWh (3320 W * 0.87).
+It is expected, as with everything, the panel performance will degrade over time. This was one of the main reasons I chose these specific Jinko modules, as they came with 25 year product warranty but more pertinent to this point a 30 year performance warranty with output guaranteed to be over 87%. Therefore, worst case scenario I'll lose 13% capacity over the next 30 years reducing the system size to 2.88 kWp (3320 W * 0.87).
 
 ![Black solar panels covering a grey tiled roof under a blue sky](solar-panels.jpeg#center)
 

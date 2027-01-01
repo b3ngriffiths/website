@@ -13,7 +13,7 @@ cover:
     hiddenInList: true
 ---
 
-The phishing click rate in your board pack measures how hard your security team made the test. It says very little about your people, and even less about your cyber resilience.
+The phishing click rate in your board pack measures how hard your security team made the test. It says very little about your people, and even less about your cyber resilience. It belongs with the other [SOC metrics that measure activity rather than security](/posts/soc-metrics/).
 
 People should still be taught about social engineering. What needs to end is the test: tricking staff into clicking, counting who did, and reporting that count as a measure of security.
 

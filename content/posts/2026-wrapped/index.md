@@ -24,8 +24,6 @@ Round four. There's something oddly satisfying about pausing at the end of the y
 - **Films**: 13 [^3]
 - **Music Listened**: 12,996 minutes _(down 36%, average 36 min per day)_ [^4]
 
-Passion took the year overall, with 544 minutes.
-
 ## Home Energy
 
 - **Total usage**: 16,213.4 kWh _(up 3.5%)_
@@ -257,6 +255,8 @@ Top 5 posts by views:
     - **Sep:** Passion
     - **Oct:** Fred again..
     - **Nov:** Martin Smith 🙈
+
+    Passion took the year overall, with 544 minutes.
 
 ---
 _Cover photo by [Włodzimierz Jaworski](https://unsplash.com/photos/green-trees-under-yellow-and-black-sky-1_VxfgTdFXQ) on [Unsplash](https://unsplash.com)._

@@ -65,7 +65,7 @@ Phishing simulation programmes. A staple.
 
 To compliance, regular phishing simulations are a control. Send campaigns, measure click rates, show reduction over time. It evidences awareness, gives the board a metric they can track, and demonstrates due diligence to auditors and regulators. Repeat clickers get targeted training. It evidences that the organisation is actively managing human risk, not just hoping people are careful. It's "obviously" good security practice.
 
-To engineering, fewer clicks doesn't mean lower risk. Users might just be reading fewer emails, or recognising the campaign format rather than developing real threat instincts. Meanwhile, a well-crafted spear phish will bypass that "training" entirely. The metric measures compliance with simulations, not resilience to real attacks. The real question isn't whether users click, it's whether your technical controls can detect, contain, and limit the damage when they do. It's "obviously" the wrong metric.
+To engineering, fewer clicks doesn't mean lower risk. Users might just be reading fewer emails, or recognising the campaign format rather than developing real threat instincts. Meanwhile, a well-crafted spear phish will bypass that "training" entirely. The metric measures compliance with simulations, not resilience to real attacks. The real question isn't whether users click, it's whether your technical controls can detect, contain, and limit the damage when they do. It's "obviously" the wrong metric. I make that case in [Assume the Click](/posts/assume-the-click/).
 
 Both teams are right from their vantage point. Both are also incomplete.
 

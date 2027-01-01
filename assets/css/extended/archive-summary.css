@@ -1,0 +1,6 @@
+.archive-summary {
+  margin: 0.15rem 0 0.35rem;
+  color: var(--secondary);
+  font-size: 15px;
+  line-height: 1.45;
+}
